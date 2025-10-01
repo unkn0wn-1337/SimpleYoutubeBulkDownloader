@@ -1,6 +1,6 @@
 # Simple YouTube Bulk Downloader
 
-**A simple CLI downloader for YouTube videos and audio. Supports single and bulk downloads.**
+**A simple downloader for YouTube videos and audio. Supports single and bulk downloads.**
 
 ---
 
